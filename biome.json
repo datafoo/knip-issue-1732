@@ -1,0 +1,125 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.13/schema.json",
+	"vcs": {
+		"enabled": true,
+		"clientKind": "git",
+		"useIgnoreFile": true,
+		"defaultBranch": "main"
+	},
+	"files": {
+		"ignoreUnknown": false
+	},
+	"formatter": {
+		"enabled": true,
+		"indentStyle": "tab",
+		"includes": ["**/*.json", "**/*.jsonc", "assets/**"]
+	},
+	"linter": {
+		"enabled": true,
+		"domains": {
+			"project": "recommended"
+		},
+		"rules": {
+			"recommended": true,
+			"a11y": {
+				"noNoninteractiveElementInteractions": "on"
+			},
+			"complexity": {
+				"noExcessiveNestedTestSuites": "on",
+				"noImplicitCoercions": "on",
+				"noUselessCatchBinding": "on",
+				"noUselessStringConcat": "on",
+				"noUselessUndefined": "on",
+				"noVoid": "on",
+				"useSimplifiedLogicExpression": "off",
+				"useWhile": "on"
+			},
+			"correctness": {
+				"noGlobalDirnameFilename": "on",
+				"noNestedComponentDefinitions": "on",
+				"noProcessGlobal": "on",
+				"noReactPropAssignments": "on",
+				"noUndeclaredDependencies": "on",
+				"useJsonImportAttributes": "on",
+				"useSingleJsDocAsterisk": "on",
+				"useUniqueElementIds": "on"
+			},
+			"performance": {
+				"noAwaitInLoops": "on",
+				"noDelete": "on",
+				"noNamespaceImport": "off"
+			},
+			"style": {
+				"noExportedImports": "on",
+				"noImplicitBoolean": "on",
+				"noInferrableTypes": "on",
+				"noJsxLiterals": "off",
+				"noNamespace": "on",
+				"noNegationElse": "off",
+				"noParameterAssign": "on",
+				"noProcessEnv": "on",
+				"noShoutyConstants": "on",
+				"noUnusedTemplateLiteral": "on",
+				"noUselessElse": "on",
+				"noYodaExpression": "on",
+				"useAsConstAssertion": "on",
+				"useBlockStatements": "on",
+				"useCollapsedElseIf": "on",
+				"useCollapsedIf": "on",
+				"useConsistentArrayType": "on",
+				"useConsistentArrowReturn": "on",
+				"useConsistentBuiltinInstantiation": "on",
+				"useConsistentCurlyBraces": "on",
+				"useConsistentMemberAccessibility": "on",
+				"useConsistentObjectDefinitions": "on",
+				"useConsistentTypeDefinitions": "on",
+				"useDefaultSwitchClause": "on",
+				"useEnumInitializers": "on",
+				"useExplicitLengthCheck": "on",
+				"useForOf": "on",
+				"useFragmentSyntax": "on",
+				"useGroupedAccessorPairs": "on",
+				"useNumberNamespace": "on",
+				"useNumericSeparators": "on",
+				"useObjectSpread": "on",
+				"useReactFunctionComponents": "on",
+				"useReadonlyClassProperties": "on",
+				"useSelfClosingElements": "on",
+				"useShorthandAssign": "on",
+				"useSingleVarDeclarator": "on",
+				"useSymbolDescription": "on",
+				"useThrowNewError": "on",
+				"useThrowOnlyError": "on",
+				"useTrimStartEnd": "on",
+				"useUnifiedTypeSignatures": "on"
+			},
+			"suspicious": {
+				"noAlert": "on",
+				"noBitwiseOperators": "on",
+				"noConstantBinaryExpressions": "on",
+				"noEmptySource": "on",
+				"noEvolvingTypes": "on",
+				"noSkippedTests": "on",
+				"noUnassignedVariables": "on",
+				"noUnusedExpressions": "on",
+				"noVar": "on",
+				"useErrorMessage": "on",
+				"useGuardForIn": "on",
+				"useNumberToFixedDigitsArgument": "on"
+			}
+		}
+	},
+	"javascript": {
+		"formatter": {
+			"quoteStyle": "double"
+		}
+	},
+	"assist": {
+		"enabled": true,
+		"actions": {
+			"source": {
+				"organizeImports": "on"
+			}
+		}
+	}
+}
